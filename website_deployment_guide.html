@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Deploy a Website - Complete Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            border-radius: 10px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 4px solid #667eea;
+        }
+        
+        .header h1 {
+            font-size: 42px;
+            color: #667eea;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .author {
+            font-size: 18px;
+            color: #764ba2;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 28px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 5px solid #764ba2;
+        }
+        
+        h3 {
+            color: #764ba2;
+            font-size: 22px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .step-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 8px;
+            border-left: 5px solid #667eea;
+        }
+        
+        .step-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        
+        .code-block {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 20px 0;
+            border: 2px solid #667eea;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+        
+        .tip-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .tip-box strong {
+            color: #856404;
+        }
+        
+        .method-card {
+            background: white;
+            border: 2px solid #667eea;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(102, 126, 234, 0.1);
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 3px solid #667eea;
+            color: #7f8c8d;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>How to Deploy a Website</h1>
+            <p class="subtitle">A Complete Step-by-Step Guide</p>
+            <p class="author">By Pranav Ajay</p>
+        </div>
+
+        <h2>Introduction</h2>
+        <p>Deploying a website means making it accessible to users on the internet. This guide will walk you through various methods of deploying your website, from basic to advanced techniques. Whether you're deploying a simple static website or a complex web application, this guide has you covered.</p>
+
+        <h2>Prerequisites</h2>
+        <div class="step-box">
+            <p><strong>Before you begin, make sure you have:</strong></p>
+            <ul>
+                <li>Your website files ready (HTML, CSS, JavaScript, etc.)</li>
+                <li>A code editor (VS Code, Sublime Text, etc.)</li>
+                <li>Basic knowledge of HTML/CSS</li>
+                <li>Git installed (optional but recommended)</li>
+                <li>A GitHub account (for free hosting options)</li>
+            </ul>
+        </div>
+
+        <h2>Method 1: GitHub Pages (Free)</h2>
+        <div class="method-card">
+            <h3>Best for: Static websites, portfolios, documentation</h3>
+            
+            <div class="step-box">
+                <p><span class="step-number">1</span><strong>Create a GitHub Repository</strong></p>
+                <ul>
+                    <li>Go to github.com and log in</li>
+                    <li>Click on "New Repository"</li>
+                    <li>Name it: <span class="highlight">username.github.io</span></li>
+                    <li>Make it public and click "Create Repository"</li>
+                </ul>
+            </div>
+
+            <div class="step-box">
+                <p><span class="step-number">2</span><strong>Upload Your Files</strong></p>
+                <p>Using Git commands:</p>
+                <div class="code-block">
+git init<br>
+git add .<br>
+git commit -m "Initial commit"<br>
+git branch -M main<br>
+git remote add origin https://github.com/username/username.github.io.git<br>
+git push -u origin main
+                </div>
+            </div>
+
+            <div class="step-box">
+                <p><span class="step-number">3</span><strong>Enable GitHub Pages</strong></p>
+                <ul>
+                    <li>Go to repository Settings</li>
+                    <li>Scroll to "Pages" section</li>
+                    <li>Select branch: <span class="highlight">main</span></li>
+                    <li>Click Save</li>
+                    <li>Your site will be live at: https://username.github.io</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Method 2: Netlify (Free)</h2>
+        <div class="method-card">
+            <h3>Best for: Modern web apps, continuous deployment</h3>
+            
+            <div class="step-box">
+                <p><span class="step-number">1</span><strong>Sign Up</strong></p>
+                <ul>
+                    <li>Go to netlify.com</li>
+                    <li>Sign up with GitHub/Email</li>
+                </ul>
+            </div>
+
+            <div class="step-box">
+                <p><span class="step-number">2</span><strong>Deploy Your Site</strong></p>
+                <p><strong>Option A: Drag and Drop</strong></p>
+                <ul>
+                    <li>Click "Add new site" → "Deploy manually"</li>
+                    <li>Drag your project folder to the upload area</li>
+                    <li>Wait for deployment to complete</li>
+                </ul>
+                <p><strong>Option B: Connect to Git</strong></p>
+                <ul>
+                    <li>Click "Add new site" → "Import from Git"</li>
+                    <li>Connect your GitHub account</li>
+                    <li>Select your repository</li>
+                    <li>Configure build settings if needed</li>
+                    <li>Click "Deploy site"</li>
+                </ul>
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Pro Tip:</strong> Netlify automatically redeploys your site whenever you push changes to your Git repository!
+            </div>
+        </div>
+
+        <h2>Method 3: Vercel (Free)</h2>
+        <div class="method-card">
+            <h3>Best for: Next.js, React apps, frontend frameworks</h3>
+            
+            <div class="step-box">
+                <p><span class="step-number">1</span><strong>Install Vercel CLI</strong></p>
+                <div class="code-block">npm install -g vercel</div>
+            </div>
+
+            <div class="step-box">
+                <p><span class="step-number">2</span><strong>Deploy</strong></p>
+                <div class="code-block">
+cd your-project<br>
+vercel
+                </div>
+                <p>Follow the prompts, and your site will be deployed instantly!</p>
+            </div>
+        </div>
+
+        <h2>Method 4: Traditional Web Hosting</h2>
+        <div class="method-card">
+            <h3>Best for: Full control, custom domains, business websites</h3>
+            
+            <div class="step-box">
+                <p><span class="step-number">1</span><strong>Choose a Hosting Provider</strong></p>
+                <p>Popular options: Hostinger, Bluehost, GoDaddy, HostGator</p>
+            </div>
+
+            <div class="step-box">
+                <p><span class="step-number">2</span><strong>Purchase Hosting Plan</strong></p>
+                <ul>
+                    <li>Select a hosting plan (shared, VPS, or dedicated)</li>
+                    <li>Register or transfer your domain name</li>
+                    <li>Complete the payment</li>
+                </ul>
+            </div>
+
+            <div class="step-box">
+                <p><span class="step-number">3</span><strong>Upload Files via FTP</strong></p>
+                <ul>
+                    <li>Download FileZilla (FTP client)</li>
+                    <li>Get FTP credentials from hosting provider</li>
+                    <li>Connect to your server</li>
+                    <li>Upload files to <span class="highlight">public_html</span> or <span class="highlight">www</span> folder</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Setting Up a Custom Domain</h2>
+        <div class="step-box">
+            <p><span class="step-number">1</span><strong>Purchase a Domain</strong></p>
+            <p>Buy from: Namecheap, GoDaddy, Google Domains, or Cloudflare</p>
+        </div>
+
+        <div class="step-box">
+            <p><span class="step-number">2</span><strong>Configure DNS Settings</strong></p>
+            <p>For GitHub Pages, add these DNS records:</p>
+            <div class="code-block">
+A Record → 185.199.108.153<br>
+A Record → 185.199.109.153<br>
+A Record → 185.199.110.153<br>
+A Record → 185.199.111.153<br>
+CNAME Record → username.github.io
+            </div>
+        </div>
+
+        <div class="step-box">
+            <p><span class="step-number">3</span><strong>Update Repository Settings</strong></p>
+            <ul>
+                <li>Go to GitHub repository settings</li>
+                <li>Under "Pages", add your custom domain</li>
+                <li>Wait for DNS propagation (up to 24 hours)</li>
+            </ul>
+        </div>
+
+        <h2>Best Practices</h2>
+        <div class="step-box">
+            <ul>
+                <li><strong>Enable HTTPS:</strong> Always use SSL certificates for security</li>
+                <li><strong>Optimize Images:</strong> Compress images before uploading</li>
+                <li><strong>Test Before Deploy:</strong> Check your site on localhost first</li>
+                <li><strong>Use Version Control:</strong> Always use Git for tracking changes</li>
+                <li><strong>Set Up Backups:</strong> Regularly backup your website files</li>
+                <li><strong>Monitor Performance:</strong> Use Google Analytics and PageSpeed Insights</li>
+                <li><strong>Keep Dependencies Updated:</strong> Regularly update frameworks and libraries</li>
+            </ul>
+        </div>
+
+        <h2>Troubleshooting Common Issues</h2>
+        <div class="method-card">
+            <h3>Site Not Loading</h3>
+            <ul>
+                <li>Check if DNS settings are correct</li>
+                <li>Wait for DNS propagation (up to 24 hours)</li>
+                <li>Clear browser cache and cookies</li>
+                <li>Verify files are in the correct directory</li>
+            </ul>
+
+            <h3>404 Errors</h3>
+            <ul>
+                <li>Ensure index.html is in the root directory</li>
+                <li>Check file paths are correct (case-sensitive)</li>
+                <li>Verify .htaccess file (if using Apache)</li>
+            </ul>
+
+            <h3>Build Failures</h3>
+            <ul>
+                <li>Check build logs for error messages</li>
+                <li>Verify all dependencies are installed</li>
+                <li>Ensure build commands are correct</li>
+                <li>Test build locally before deploying</li>
+            </ul>
+        </div>
+
+        <div class="tip-box">
+            <strong>🎉 Congratulations!</strong> You now know multiple ways to deploy your website. Choose the method that best fits your project needs and technical requirements. Happy deploying!
+        </div>
+
+        <div class="footer">
+            <p><strong>Course Material by Pranav Ajay</strong></p>
+            <p>For more tutorials and resources, keep learning and building!</p>
+            <p style="margin-top: 20px; color: #667eea;">© 2025 - Website Deployment Guide</p>
+        </div>
+    </div>
+</body>
+</html>
